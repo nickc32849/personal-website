@@ -142,15 +142,15 @@ const sectionsAfter = sections.filter((s) => s.afterDescription);
             {sec.body && !sec.bodyBelow && (
               <p class="detail-section-body">{sec.body}</p>
             )}
-            <div class="detail-gallery">
+            <div class={`detail-gallery${sec.wide ? " is-wide" : ""}`}>
               {sec.images.map((image) => (
                 <figure class="gallery-item">
                   {image.type === "video" ? (
                     <video src={image.src} controls muted playsinline preload="metadata" />
                   ) : (
-                    <img src={image.src} alt={image.caption} loading="lazy" />
+                    <img src={image.src} alt={image.caption || sec.title} loading="lazy" />
                   )}
-                  <figcaption>{image.caption}</figcaption>
+                  {image.caption && <figcaption>{image.caption}</figcaption>}
                 </figure>
               ))}
             </div>
@@ -331,6 +331,15 @@ const sectionsAfter = sections.filter((s) => s.afterDescription);
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
     margin-block: 2rem;
+  }
+  /* Full-width single-column gallery (e.g. a detailed schematic). */
+  .detail-gallery.is-wide {
+    grid-template-columns: 1fr;
+  }
+  /* Schematics need full fidelity: skip the desaturating image treatment. */
+  .detail-gallery.is-wide .gallery-item img {
+    filter: none;
+    background: #fff;
   }
   .gallery-item {
     margin: 0;

@@ -52,6 +52,10 @@ export const projects = [
     //   { date: "Aug 1, 2026", text: "What happened in one line." }
     log: [
       {
+        date: "Aug 2026",
+        text: "Completed schematic capture of the controller in Altium Designer",
+      },
+      {
         date: "Jul 15, 2026",
         text: "First motor spin under field-oriented control on the ST development kit",
       },
@@ -112,6 +116,17 @@ export const projects = [
             src: "/projects/foc-motor-controller/halfbridge-shootthrough.png",
             caption:
               "1µs deliberate gate overlap: ~315A fault current, node at half rail, load unaffected.",
+          },
+        ],
+      },
+      {
+        title: "Altium Schematic",
+        afterDescription: true,
+        wide: true,
+        images: [
+          {
+            src: "/projects/foc-motor-controller/altium-schematic.png",
+            caption: "Schematic capture of the controller in Altium Designer",
           },
         ],
       },
