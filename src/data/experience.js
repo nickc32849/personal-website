@@ -21,8 +21,9 @@ export const experiences = [
     location: "Beverly, MA",
     dates: "Jun to Dec 2026",
     prose: [
-      "CPI Electron Device Business builds high-power RF and microwave components for radar and aerospace systems. As an Electrical Engineering Co-op, I work across both design and manufacturing on a mixed-signal control board and the RF unit it goes into, from prototype bring-up and schematic redesign in OrCAD X Capture to RF test, production rework, and formal change control.",
-      "My main project is improving a board that already works. The legacy board and its replacement prototype both pass test, so every change needs one clear reason and before-and-after data. I audited every IC on the board against its datasheet operating limits, found places to add margin, and bench-tested the first change on the prototype. The other lesson came from the test floor. Two layout requirements for the next revision came from the lead test technician, who knows what the hardware goes through in test, so I now ask the people who test a design before it is locked.",
+      "CPI Electron Device Business builds high-power RF and microwave components for radar, aerospace, medical device, and scientific systems. As the Electrical Engineering Co-op, I work across both design and manufacturing on a mixed-signal control board and the RF unit it goes into, from prototype bring-up and schematic redesign in OrCAD X Capture to RF testing, production rework, and formal change documentation.",
+      "My main project is improving a board that already works. It passes test and meets spec, so every change needs at least one clear reason backed by data. I audited every IC on the board against its datasheet operating limits, found places to add margin, and bench-tested the first change on the prototype. Another lesson came from the test floor. Two layout requirements for the next revision came from the lead test technician, who knows what the hardware goes through in test. Now before I finalize a change, I get input from people who regularly test the product.",
+      "The biggest lesson I’ve learned has been to understand the entire system. Not just knowing my part of it, but also how it fits in the larger whole under different conditions, and constantly asking myself “Why is this here? Is this truly necessary?” For the circuit board I’m working on, this looks like how it interfaces with the RF circuit and how it behaves at different temperatures.",
     ],
     bullets: [
       "Brought up a legacy-replacement prototype of a mixed-signal control board, resolving 20 findings (supply current, floating inputs, pinout, pad sizing, BOM-to-schematic alignment) across prototype and legacy boards, and initiated a Rev 2 layout with every fix plus test points.",
@@ -36,7 +37,7 @@ export const experiences = [
       "Added 24 products to the division's design database for the department head, pulling electrical and mechanical specifications from customer specifications, drawings, and datasheets.",
     ],
     current:
-      "Finishing validation of the first board change across temperature, taking the next two changes to the bench, and completing the high-power section of the test procedure.",
+      "Finishing validation of the first board change across temperature, testing the next two changes, and completing the high-power section of the test procedure.",
   },
   {
     role: "Spacecraft Technology Intern",
